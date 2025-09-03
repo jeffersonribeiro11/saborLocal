@@ -1,0 +1,33 @@
+key: Button_q7ov5j42
+type: Button
+props:
+  button:
+    text:
+      themeStyle: TITLE_MEDIUM
+      selectable: true
+      textValue:
+        inputValue: Entrar
+      colorValue:
+        inputValue:
+          value: "4294967295"
+    borderRadius:
+      type: FF_BORDER_RADIUS_ALL
+      allValue:
+        inputValue: 12
+    innerPadding:
+      type: FF_PADDING_ALL
+      allValue:
+        inputValue: 8
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 400
+      height:
+        pixelsValue:
+          inputValue: 50
+    elevationValue:
+      inputValue: 0
+    fillColorValue:
+      inputValue:
+        value: "4293357393"
+  padding: {}

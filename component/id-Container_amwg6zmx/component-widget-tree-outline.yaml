@@ -1,0 +1,34 @@
+node:
+  key: Container_amwg6zmx
+  children:
+    - key: Container_kznqcb12
+      children:
+        - key: Row_d5e65a6t
+          children:
+            - key: Container_xung5y9v
+              children:
+                - key: Column_bgnfouaz
+                  children:
+                    - key: Container_bmn3lziz
+                      children:
+                        - key: Stack_wilaf33h
+                          children:
+                            - key: Image_k84ewodv
+                    - key: Text_f0rttbfi
+                    - key: Text_nd35e7v9
+                    - key: Column_c59hc5j8
+                      children:
+                        - key: TextField_iq5u51c0
+                        - key: TextField_2oj5ghki
+                        - key: Container_9qona0bf
+                          children:
+                            - key: Row_4vtwq2n5
+                              children:
+                                - key: Button_rt5dk3la
+                                - key: Button_gt42z8bh
+                    - key: Button_q7ov5j42
+                    - key: Text_nxds513l
+                    - key: Row_njjzbocl
+                      children:
+                        - key: Text_0xx25q1q
+                        - key: Text_4qv6hlgk

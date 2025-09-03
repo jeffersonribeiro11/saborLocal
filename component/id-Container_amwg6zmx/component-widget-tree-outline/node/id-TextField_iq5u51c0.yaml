@@ -1,0 +1,46 @@
+key: TextField_iq5u51c0
+type: TextField
+props:
+  padding: {}
+  textField:
+    textStyle:
+      themeStyle: BODY_LARGE
+    inputDecoration:
+      inputBorderType: none
+      borderRadius:
+        type: FF_BORDER_RADIUS_ALL
+        allValue:
+          inputValue: 12
+      contentPadding:
+        leftValue:
+          inputValue: 16
+        topValue:
+          inputValue: 16
+        rightValue:
+          inputValue: 16
+        bottomValue:
+          inputValue: 16
+      hintStyle:
+        themeStyle: BODY_LARGE
+      hintText:
+        textValue:
+          inputValue: E-mail
+      filledValue:
+        inputValue: true
+      fillColorValue:
+        inputValue:
+          value: "4294565060"
+    width:
+      pixelsValue:
+        inputValue: 400
+    maxLinesValue:
+      inputValue: 1
+    autofocusValue:
+      inputValue: false
+    trailingIconValue:
+      inputValue:
+        sizeValue:
+          inputValue: 22
+        colorValue:
+          inputValue:
+            themeColor: SECONDARY_TEXT

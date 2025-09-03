@@ -1,0 +1,32 @@
+key: Button_gt42z8bh
+type: Button
+props:
+  button:
+    text:
+      themeStyle: BODY_MEDIUM
+      selectable: true
+      textValue:
+        inputValue: Gmail
+      colorValue:
+        inputValue:
+          value: "4294967295"
+    borderRadius:
+      type: FF_BORDER_RADIUS_ALL
+      allValue:
+        inputValue: 20
+    innerPadding:
+      type: FF_PADDING_ALL
+      allValue:
+        inputValue: 8
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 120
+      height:
+        pixelsValue:
+          inputValue: 40
+    elevationValue:
+      inputValue: 0
+    fillColorValue:
+      inputValue:
+        value: "4282549748"

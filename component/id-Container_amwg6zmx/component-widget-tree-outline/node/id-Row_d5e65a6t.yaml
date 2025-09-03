@@ -1,0 +1,7 @@
+key: Row_d5e65a6t
+type: Row
+props:
+  row:
+    listSpacing:
+      spacingValue:
+        inputValue: 16

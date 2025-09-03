@@ -1,0 +1,20 @@
+key: Container_bmn3lziz
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 120
+      height:
+        pixelsValue:
+          inputValue: 120
+    boxDecoration:
+      borderRadius:
+        type: FF_BORDER_RADIUS_ALL
+        allValue:
+          inputValue: 16
+      colorValue:
+        inputValue:
+          value: "4293357393"
+  padding: {}

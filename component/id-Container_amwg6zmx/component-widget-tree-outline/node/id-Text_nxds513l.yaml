@@ -1,0 +1,14 @@
+key: Text_nxds513l
+type: Text
+props:
+  text:
+    themeStyle: BODY_SMALL
+    selectable: false
+    textValue:
+      inputValue: Esqueci minha senha
+    colorValue:
+      inputValue:
+        value: "4280948752"
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding: {}

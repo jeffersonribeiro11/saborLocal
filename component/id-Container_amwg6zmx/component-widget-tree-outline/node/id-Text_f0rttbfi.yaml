@@ -1,0 +1,16 @@
+key: Text_f0rttbfi
+type: Text
+props:
+  text:
+    themeStyle: HEADLINE_MEDIUM
+    selectable: false
+    textValue:
+      inputValue: Bem-vindo ao Sabor Local!
+    colorValue:
+      inputValue:
+        value: "4280948752"
+    fontWeightValue:
+      inputValue: w600
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding: {}

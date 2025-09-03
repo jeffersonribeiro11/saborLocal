@@ -1,0 +1,24 @@
+key: Image_k84ewodv
+type: Image
+props:
+  image:
+    type: FF_IMAGE_TYPE_ASSET
+    fit: FF_BOX_FIT_COVER
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: Infinity
+      height:
+        pixelsValue:
+          inputValue: Infinity
+    pathValue:
+      inputValue: projects/a-d-s1-b-n-hello-world-eb0q4q/assets/nze8tqbczjrj/WhatsApp_Image_2025-09-03_at_00.12.09.jpeg
+    format: FF_IMAGE_FORMAT_IMAGE
+  responsiveVisibility: {}
+  opacity:
+    opacityValue:
+      inputValue: 1
+    animatedOpacity: {}
+parameterValues:
+  parameterPasses: {}
+valueKey: {}

@@ -1,0 +1,13 @@
+key: Text_4qv6hlgk
+type: Text
+props:
+  text:
+    themeStyle: BODY_SMALL
+    selectable: false
+    textValue:
+      inputValue: Cadastre-se
+    colorValue:
+      inputValue:
+        value: "4280948752"
+    fontWeightValue:
+      inputValue: w600

@@ -1,0 +1,21 @@
+key: Container_9qona0bf
+type: Container
+props:
+  container:
+    dimensions:
+      width:
+        pixelsValue:
+          inputValue: 400
+      height:
+        pixelsValue:
+          inputValue: 40
+    boxDecoration:
+      borderRadius:
+        type: FF_BORDER_RADIUS_ALL
+        allValue:
+          inputValue: 20
+      colorValue:
+        inputValue:
+          value: "16777215"
+    animationDurationValue:
+      inputValue: 100

@@ -1,0 +1,14 @@
+key: Text_nd35e7v9
+type: Text
+props:
+  text:
+    themeStyle: BODY_MEDIUM
+    selectable: false
+    textValue:
+      inputValue: Conecte-se e libere seus sabores reais
+    colorValue:
+      inputValue:
+        value: "4280948752"
+    textAlignValue:
+      inputValue: ALIGN_CENTER
+  padding: {}
